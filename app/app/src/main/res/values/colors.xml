@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#0060AE</color>
+    <color name="colorPrimaryDark">#003C78</color>
+    <color name="colorAccent">#FF7E00</color>
+    <color name="textColorPrimary">#442C2E</color>
+    <color name="toolbarIconColor">#FFFFFF</color>
+    <color name="loginPageBackgroundColor">#FFFFFF</color>
+    <color name="productGridBackgroundColor">#FFFFFF</color>
+    <color name="listTextColorPrimary">#000000</color>
+    <color name="listTextColorSecondary">#323232</color>
+    <color name="listTextColorTertiary">#606060</color>
+    <color name="alertDialogButtonTextColor">#E89310</color>
+</resources>

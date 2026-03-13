@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/loginPageBackgroundColor"
+    android:minHeight="64dp"
+    android:orientation="horizontal">
+
+    <ImageView
+        android:id="@+id/productIcon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:layout_marginTop="16dp"
+        app:srcCompat="@drawable/dashboard_action_product"
+        android:tint="@color/colorPrimary"
+        />
+
+    <LinearLayout
+        android:id="@+id/productTextControl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_toRightOf="@id/productIcon"
+        android:layout_toEndOf="@id/productIcon"
+        android:paddingTop="4dp"
+        android:layout_weight="0.60">
+        <TextView
+            android:id="@+id/product_primary_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAppearance="?attr/textAppearanceSubtitle1"
+            android:textColor="@color/listTextColorPrimary"
+            android:text="abcd"/>
+
+        <TextView
+            android:id="@+id/product_secondary_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/product_primary_text"
+            android:layout_gravity="center_vertical"
+            android:layout_toEndOf="@id/product_primary_text"
+            android:maxLines="2"
+            android:textAppearance="?attr/textAppearanceBody2"
+            android:textColor="@color/listTextColorSecondary"
+            android:text="efgh"
+            android:layout_toRightOf="@id/product_primary_text" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/product_primary_text"
+                android:layout_gravity="center_vertical"
+                android:layout_toEndOf="@id/product_primary_text"
+                android:maxLines="2"
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:textColor="@color/listTextColorTertiary"
+                android:text="Brand:"
+                android:layout_toRightOf="@id/product_primary_text" />
+            <TextView
+                android:id="@+id/product_brand_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/product_primary_text"
+                android:layout_gravity="center_vertical"
+                android:layout_toEndOf="@id/product_primary_text"
+                android:maxLines="2"
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:textColor="@color/listTextColorTertiary"
+                android:text="efgh"
+                android:layout_toRightOf="@id/product_primary_text" />
+            <TextView
+                android:layout_marginLeft="40dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/product_primary_text"
+                android:layout_gravity="center_vertical"
+                android:layout_toEndOf="@id/product_primary_text"
+                android:maxLines="2"
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:textColor="@color/listTextColorTertiary"
+                android:text="Color:"
+                android:layout_toRightOf="@id/product_primary_text" />
+            <TextView
+                android:id="@+id/product_color_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/product_primary_text"
+                android:layout_gravity="center_vertical"
+                android:layout_toEndOf="@id/product_primary_text"
+                android:maxLines="2"
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:textColor="@color/listTextColorTertiary"
+                android:text="efgh"
+                android:layout_toRightOf="@id/product_primary_text" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:id="@+id/WarehouseAndExistingStock"
+            android:visibility="gone">
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/product_primary_text"
+                android:layout_gravity="center_vertical"
+                android:layout_toEndOf="@id/product_primary_text"
+                android:maxLines="2"
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:textColor="@color/listTextColorTertiary"
+                android:text="Warehouse:"
+                android:layout_toRightOf="@id/product_primary_text" />
+            <TextView
+                android:id="@+id/product_warehouse_text_WarehouseAndExistingStockSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/product_primary_text"
+                android:layout_gravity="center_vertical"
+                android:layout_toEndOf="@id/product_primary_text"
+                android:maxLines="2"
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:textColor="@color/listTextColorTertiary"
+                android:text="efgh"
+                android:layout_toRightOf="@id/product_primary_text" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/product_primary_text"
+                android:layout_toEndOf="@id/product_primary_text"
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:textColor="@color/listTextColorTertiary"
+                android:text="Stock:"
+                android:layout_toRightOf="@id/product_primary_text" />
+            <TextView
+                android:id="@+id/product_existingStock_text_WarehouseAndExistingStockSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/product_primary_text"
+                android:layout_gravity="center_vertical"
+                android:layout_toEndOf="@id/product_primary_text"
+                android:maxLines="2"
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:textColor="@color/listTextColorTertiary"
+                android:text="efgh"
+                android:layout_toRightOf="@id/product_primary_text" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:id="@+id/WarehouseAndStandardPrice"
+            android:visibility="gone">
+            <TextView
+                android:id="@+id/product_warehouse_label_WarehouseAndStandardPriceSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/product_primary_text"
+                android:layout_gravity="center_vertical"
+                android:layout_toEndOf="@id/product_primary_text"
+                android:maxLines="2"
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:textColor="@color/listTextColorTertiary"
+                android:text="Warehouse:"
+                android:layout_toRightOf="@id/product_primary_text" />
+            <TextView
+                android:id="@+id/product_warehouse_text_WarehouseAndStandardPriceSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/product_primary_text"
+                android:layout_gravity="center_vertical"
+                android:layout_toEndOf="@id/product_primary_text"
+                android:maxLines="2"
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:textColor="@color/listTextColorTertiary"
+                android:text="efgh"
+                android:layout_toRightOf="@id/product_primary_text" />
+            <TextView
+                android:id="@+id/product_standardPrice_label_WarehouseAndStandardPriceSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/product_primary_text"
+                android:layout_gravity="center_vertical"
+                android:layout_toEndOf="@id/product_primary_text"
+                android:maxLines="2"
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:textColor="@color/listTextColorTertiary"
+                android:text="Standard Price:"
+                android:layout_toRightOf="@id/product_primary_text" />
+            <TextView
+                android:id="@+id/product_standardPrice_text_WarehouseAndStandardPriceSection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/product_primary_text"
+                android:layout_gravity="center_vertical"
+                android:layout_toEndOf="@id/product_primary_text"
+                android:maxLines="2"
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:textColor="@color/listTextColorTertiary"
+                android:text="efgh"
+                android:layout_toRightOf="@id/product_primary_text" />
+        </LinearLayout>
+
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:id="@+id/WarehouseAndStockAvailability"
+            android:visibility="gone">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/product_primary_text"
+                android:layout_gravity="center_vertical"
+                android:layout_toEndOf="@id/product_primary_text"
+                android:maxLines="2"
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:textColor="@color/listTextColorTertiary"
+                android:text="Warehouse:"
+                android:layout_toRightOf="@id/product_primary_text" />
+            <TextView
+                android:id="@+id/product_warehouse_text_WarehouseAndStockAvailabilitySection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/product_primary_text"
+                android:layout_gravity="center_vertical"
+                android:layout_toEndOf="@id/product_primary_text"
+                android:maxLines="2"
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:textColor="@color/listTextColorTertiary"
+                android:text="efgh"
+                android:layout_toRightOf="@id/product_primary_text" />
+            <TextView
+                android:layout_marginLeft="40dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/product_primary_text"
+                android:layout_gravity="center_vertical"
+                android:layout_toEndOf="@id/product_primary_text"
+                android:maxLines="2"
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:textColor="@color/listTextColorTertiary"
+                android:text="Stock Availability:"
+                android:layout_toRightOf="@id/product_primary_text" />
+            <TextView
+                android:id="@+id/product_stockAvailability_text_WarehouseAndStockAvailabilitySection"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/product_primary_text"
+                android:layout_gravity="center_vertical"
+                android:layout_toEndOf="@id/product_primary_text"
+                android:maxLines="2"
+                android:textAppearance="?attr/textAppearanceBody2"
+                android:textColor="@color/listTextColorTertiary"
+                android:text="efgh"
+                android:layout_toRightOf="@id/product_primary_text" />
+        </LinearLayout>
+
+    </LinearLayout>
+    <ImageButton
+        android:id="@+id/editDeleteButtonProduct"
+        android:layout_width="80dp"
+        android:layout_height="40dp"
+        android:layout_toEndOf="@id/productTextControl"
+        android:layout_toRightOf="@id/productTextControl"
+        android:layout_weight="0.20"
+        android:layout_marginRight="16dp"
+        android:layout_marginTop="36dp"
+        android:backgroundTint="@color/loginPageBackgroundColor"
+        app:srcCompat="@drawable/prodmgmt_action_more"></ImageButton>
+
+</LinearLayout>

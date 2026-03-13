@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/loginPageBackgroundColor"
+    android:minHeight="64dp"
+    android:orientation="horizontal">
+
+    <ImageView
+        android:id="@+id/mtrl_list_item_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        app:srcCompat="@drawable/dashboard_action_employee"
+        android:tint="@color/colorPrimary"
+        />
+
+    <LinearLayout
+        android:id="@+id/employeeTextControl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_toRightOf="@id/mtrl_list_item_icon"
+        android:layout_toEndOf="@id/mtrl_list_item_icon"
+        android:paddingTop="4dp"
+        android:layout_weight="0.60">
+        <TextView
+            android:id="@+id/employee_primary_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAppearance="?attr/textAppearanceSubtitle1"
+            android:textColor="@color/listTextColorPrimary"
+            android:text="abcd"/>
+
+        <TextView
+            android:id="@+id/employee_secondary_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/employee_primary_text"
+            android:layout_gravity="center_vertical"
+            android:layout_toEndOf="@id/employee_primary_text"
+            android:maxLines="2"
+            android:textAppearance="?attr/textAppearanceBody2"
+            android:textColor="@color/listTextColorSecondary"
+            android:text="efgh"
+            android:layout_toRightOf="@id/employee_primary_text" />
+    </LinearLayout>
+    <ImageButton
+        android:id="@+id/editDeleteButton"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_toEndOf="@id/employeeTextControl"
+        android:layout_toRightOf="@id/employeeTextControl"
+        android:layout_weight="0.20"
+        android:layout_marginRight="16dp"
+        android:backgroundTint="@color/loginPageBackgroundColor"
+        app:srcCompat="@drawable/prodmgmt_action_more"></ImageButton>
+
+</LinearLayout>

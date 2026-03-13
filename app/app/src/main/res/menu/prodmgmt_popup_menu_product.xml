@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/editButton"
+        android:title="Edit" />
+    <item
+        android:id="@+id/deleteButton"
+        android:title="Delete"/>
+    <item
+        android:id="@+id/updatePrice"
+        android:title="Update Price"/>
+    <item
+        android:id="@+id/updateInventory"
+        android:title="Manage Inventory"/>
+    <item
+        android:id="@+id/submitOrder"
+        android:title="Order"/>
+</menu>

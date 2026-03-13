@@ -1,0 +1,1494 @@
+{
+	"info": {
+		"_postman_id": "4eb5193a-96f0-4740-a981-bf0a4428153e",
+		"name": "ProductManagement-API-heroku",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Insert Area",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\":\"qwerty\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/area/insert",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"area",
+						"insert"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Area",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":\"3\",\r\n    \"name\":\"sap\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/area/update",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"area",
+						"update"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Area",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":\"4\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/area/delete",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"area",
+						"delete"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Area",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/area/get/1",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"area",
+						"get",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Area",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/area/getAll",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"area",
+						"getAll"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Insert Brand",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\":\"Singabond SP\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/brand/insert",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"brand",
+						"insert"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Brand",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":2,\r\n    \"name\":\"Singabond SP01\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/brand/update",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"brand",
+						"update"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Brand",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":2\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/brand/delete",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"brand",
+						"delete"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Brand",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":2\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/brand/get/1",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"brand",
+						"get",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Brand",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":2\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/brand/getAll",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"brand",
+						"getAll"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Insert Client",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\":\"Shanti Gears\",\r\n    \"address\":\"CBE\",\r\n    \"areaid\":\"1\",\r\n    \"customerid\":\"C001\",\r\n    \"creditLimit\":0,\r\n    \"remarks\":\"test\",\r\n    \"paymentBalance\":0\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/client/insert",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"client",
+						"insert"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Client",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":1,\r\n    \"name\":\"Shanti Gears\",\r\n    \"address\":\"CBE-001\",\r\n    \"areaid\":\"1\",\r\n    \"customerid\":\"C001\",\r\n    \"creditLimit\":0,\r\n    \"remarks\":\"test\",\r\n    \"paymentBalance\":0\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/client/update",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"client",
+						"update"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Client",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":2\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/client/delete",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"client",
+						"delete"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Client",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":2\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/client/get/1",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"client",
+						"get",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Client",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":2\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/client/getAll",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"client",
+						"getAll"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Insert Color",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\":\"Blue\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/color/insert",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"color",
+						"insert"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Color",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":\"3\",\r\n    \"name\":\"White\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/color/update",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"color",
+						"update"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Color",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":\"3\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/color/delete",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"color",
+						"delete"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Color",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":\"3\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/color/get/2",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"color",
+						"get",
+						"2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Color",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":\"3\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/color/getAll",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"color",
+						"getAll"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Insert Employee",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\":\"John Smith\",\r\n    \"address\":\"CBE\",\r\n    \"areaid\":\"1\",\r\n    \"employeeid\":\"E001\",\r\n    \"idProof\":\"PAN\",\r\n    \"remarks\":\"test\",\r\n    \"bankDetails\":\"ICICI\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/employee/insert",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"employee",
+						"insert"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Employee",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":1,\r\n    \"name\":\"John Smith\",\r\n    \"address\":\"CBE-002\",\r\n    \"areaid\":\"1\",\r\n    \"employeeid\":\"E001\",\r\n    \"idProof\":\"PAN\",\r\n    \"remarks\":\"test\",\r\n    \"bankDetails\":\"ICICI\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/employee/update",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"employee",
+						"update"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Employee",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":3\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/employee/delete",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"employee",
+						"delete"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Employee",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":3\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/employee/get/1",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"employee",
+						"get",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Employee",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":3\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/employee/getAll",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"employee",
+						"getAll"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Insert Product",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\":\"Singaseal 322\",\r\n    \"details\":\"Adhesive\",\r\n    \"productid\":\"P001\",\r\n    \"colorid\":\"1\",\r\n    \"brandid\":\"1\",\r\n    \"remarks\":\"test\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/product/insert",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"product",
+						"insert"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Product",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":1,\r\n    \"name\":\"Singaseal 322\",\r\n    \"details\":\"Adhesive bond\",\r\n    \"productid\":\"P001\",\r\n    \"colorid\":\"1\",\r\n    \"brandid\":\"1\",\r\n    \"remarks\":\"test\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/product/update",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"product",
+						"update"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Product",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":2\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/product/delete",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"product",
+						"delete"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Product",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":2\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/product/get/1",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"product",
+						"get",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Product",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":2\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/product/getAll",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"product",
+						"getAll"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Insert Inventory History",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"productId\":\"1\",\r\n    \"incomingStock\":\"100\",\r\n    \"incomingStockDate\":\"2021-11-14\",\r\n    \"warehouseid\":\"1\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/inventoryHistory/insert",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"inventoryHistory",
+						"insert"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Inventory History",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"productId\":\"1\",\r\n    \"incomingStock\":\"100\",\r\n    \"incomingStockDate\":\"2021-11-14\",\r\n    \"warehouseid\":\"1\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/inventoryHistory/get/1",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"inventoryHistory",
+						"get",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Insert Order History",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"productId\":\"1\",\r\n    \"incomingStock\":\"100\",\r\n    \"incomingStockDate\":\"2021-11-14\",\r\n    \"warehouseid\":\"1\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/inventoryHistory/insert",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"inventoryHistory",
+						"insert"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Order History",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"productId\":\"1\",\r\n    \"incomingStock\":\"100\",\r\n    \"incomingStockDate\":\"2021-11-14\",\r\n    \"warehouseid\":\"1\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/inventoryHistory/get/1",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"inventoryHistory",
+						"get",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Payment History",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"productId\":\"1\",\r\n    \"incomingStock\":\"100\",\r\n    \"incomingStockDate\":\"2021-11-14\",\r\n    \"warehouseid\":\"1\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/inventoryHistory/get/1",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"inventoryHistory",
+						"get",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Insert Payment History",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"productId\":\"1\",\r\n    \"incomingStock\":\"100\",\r\n    \"incomingStockDate\":\"2021-11-14\",\r\n    \"warehouseid\":\"1\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/inventoryHistory/insert",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"inventoryHistory",
+						"insert"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Insert Warehouse",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\":\"Test Warehouse\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/warehouse/insert",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"warehouse",
+						"insert"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Warehouse",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":2,\r\n    \"name\":\"Test Warehouse0001\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/warehouse/update",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"warehouse",
+						"update"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete Warehouse",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":2\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/warehouse/delete",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"warehouse",
+						"delete"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Warehouse",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":2\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/warehouse/get/1",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"warehouse",
+						"get",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get All Warehouse",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":2\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/warehouse/getAll",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"warehouse",
+						"getAll"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"username\":\"admin\",\r\n    \"password\":\"admin\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/login",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "User Insert",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"userName\":\"adminnew\",\r\n    \"password\":\"admin\",\r\n    \"name\":\"Smith\",\r\n    \"role\":\"Admin\",\r\n    \"location\":\"Erode\",\r\n    \"AreaId\":\"1\",\r\n    \"WarehouseId\":\"1\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/appUser/insert",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"appUser",
+						"insert"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Insert Stock",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"productId\":\"1\",\r\n    \"warehouseId\":\"1\",\r\n    \"remainingStockQuantity\":\"10\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/stock/insert",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"stock",
+						"insert"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Update Stock",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"productId\":\"1\",\r\n    \"warehouseId\":\"1\",\r\n    \"remainingStockQuantity\":\"10\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/stock/update",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"stock",
+						"update"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Insert Product Price",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"productId\":\"1\",\r\n    \"warehouseId\":\"1\",\r\n    \"range\":\"100\",\r\n    \"productPrice\":\"100\",\r\n    \"discount\":\"10\",\r\n    \"standardPrice\":\"90\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/productprice/insert",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"productprice",
+						"insert"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Product Price",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/productPrice/get/1/1",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"productPrice",
+						"get",
+						"1",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Product Price by Warehouse Id",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://product-manage-api.herokuapp.com/api/productPrice/getProductsByWareHouseId/1",
+					"protocol": "https",
+					"host": [
+						"product-manage-api.herokuapp.com"
+					],
+					
+					"path": [
+						"api",
+						"productPrice",
+						"getProductsByWareHouseId",
+						"1"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

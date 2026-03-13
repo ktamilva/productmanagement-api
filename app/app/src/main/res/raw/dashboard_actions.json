@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Employee Details",
+    "fragmentKey": "employeeDetails",
+    "role": "admin"
+  },
+  {
+    "title": "Inventory Management",
+    "fragmentKey": "inventoryManagement",
+    "role": "admin"
+  },
+  {
+    "title": "Price List Update",
+    "fragmentKey": "priceListUpdate",
+    "role": "admin"
+  },
+  {
+    "title": "Create Product",
+    "fragmentKey": "createProduct",
+    "role": "admin"
+  },
+  {
+    "title": "Order",
+    "fragmentKey": "createOrderAdmin",
+    "role": "admin"
+  },
+  {
+    "title": "Outstanding Payment",
+    "fragmentKey": "viewOutstandingPayment",
+    "role": "admin"
+  },
+  {
+    "title": "View Order History",
+    "fragmentKey": "viewOrderHistory",
+    "role": "admin"
+  },
+  {
+    "title": "Standard Price List",
+    "fragmentKey": "viewStandardPriceList",
+    "role": "sales"
+  },
+  {
+    "title": "Client",
+    "fragmentKey": "createClient",
+    "role": "sales"
+  },
+  {
+    "title": "Inventory",
+    "fragmentKey": "createInventory",
+    "role": "sales"
+  },
+  {
+    "title": "Balance Sheet",
+    "fragmentKey": "addBalancePayment",
+    "role": "sales"
+  },
+  {
+    "title": "Order",
+    "fragmentKey": "addOrderBysales",
+    "role": "sales"
+  }
+]

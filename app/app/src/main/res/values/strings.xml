@@ -1,0 +1,22 @@
+<resources>
+    <string name="prodmgmt_app_name">Product Management</string>
+    <string name="prodmgmt_hint_username">Username</string>
+    <string name="prodmgmt_hint_password">Password</string>
+    <string name="prodmgmt_button_next">Login</string>
+    <string name="prodmgmt_button_cancel">Cancel</string>
+    <string name="prodmgmt_error_password">Password cannot be empty</string>
+    <string name="prodmgmt_invalid_credentials">Invalid credentials</string>
+    <string name="prodmgmt_filter_title">Filter</string>
+    <string name="prodmgmt_notification_title">Notification</string>
+    <string name="prodmgmt_product_title">Title</string>
+    <string name="prodmgmt_product_description">Secondary text</string>
+
+    <string name="prodmgmt_featured_label">Featured</string>
+    <string name="prodmgmt_apartment_label">Apartment</string>
+    <string name="prodmgmt_accessories_label">Accessories</string>
+    <string name="prodmgmt_shoes_label">Shoes</string>
+    <string name="prodmgmt_tops_label">Tops</string>
+    <string name="prodmgmt_bottoms_label">Bottoms</string>
+    <string name="prodmgmt_dresses_label">Dresses</string>
+    <string name="prodmgmt_account_label">My Account</string>
+</resources>
